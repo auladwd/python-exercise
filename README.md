@@ -63,14 +63,3 @@
 - Printed alert or safe message
 
 ---
-
-## Conclusion
-
-These labs demonstrate:
-
-- Input handling
-- Conditional logic
-- Functions
-- Loops and data structures
-- String manipulation
-- Boolean logic
